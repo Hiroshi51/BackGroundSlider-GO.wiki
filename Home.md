@@ -1,11 +1,10 @@
 # BackGroundSlider-GO
 
 This is a simple BackGroundSlide jQuery Plug in.
-You can modify this plugin flexbly. I especially reccoment that you use this to create a dynamic full page background.
+You can modify this plugin flexble way. I especially reccomend that you use this to create a dynamic full page background.
 please read the instruction below.
 
 ### step1
-![screenShot](BackGroundSlider-GO/screenshot/picture01.png)
 prepare images named 
 wall1.jpg
 wall2.jpg
@@ -40,3 +39,21 @@ call the function like below
 		"imgDirectory"     : 'img/slide/', //the path to the slideImages folder. Dont foget "/" at the end
 		});
     });
+
+### step5
+create div with the ID "slide"
+
+    <div id="slide">
+
+      <div id="content">
+       <!-- your content is here --> 
+        <h1>This is GoBackgroundSlide</h1>
+        <p>Hi, with this Jquery Script, you can easily simply modify the background slideShow to make your website more interactive 
+       <!-- your content is here --> 
+      </div>
+  
+      <!-- cover the whole slide with transparet blackMask --> 
+      <div id="blackMask">.</div>
+      <!-- cover the whole slide with transparet blackMask --> 
+  
+    </div>
