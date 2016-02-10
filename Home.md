@@ -5,6 +5,7 @@ You can modify this plugin flexbly. I especially reccoment that you use this to 
 please read the instruction below.
 
 ### step1
+![screenShot](BackGroundSlider-GO/screenshot/picture01.png)
 prepare images named 
 wall1.jpg
 wall2.jpg
@@ -28,3 +29,14 @@ link the css in head tag
 
     <link rel="stylesheet" href="style.css" type="text/css" />
 
+
+### step4
+call the function like below
+
+    $(document).ready(function(){
+    $("#slide").BackgroundSliderGO({
+        "NumberOfImgs"     : 5,            //NumberOfPictures Caution! It must be more than or equal to 2 and up to the       number of images in the folder 
+        "fadeSpeed"        : 2000,         //fadeIn-Out Speed
+		"imgDirectory"     : 'img/slide/', //the path to the slideImages folder. Dont foget "/" at the end
+		});
+    });
